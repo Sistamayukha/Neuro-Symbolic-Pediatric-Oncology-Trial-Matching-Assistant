@@ -123,6 +123,8 @@ flowchart TD
     T -->|No| V[Generate deterministic explanation]
   end
 ```
+<img width="1197" height="852" alt="image" src="https://github.com/user-attachments/assets/f3c5de60-1d8d-4092-80e5-bdffe834a70f" />
+
 
 The symbolic engine determines the assessment. The language model verbalizes supplied proof evidence rather than making an independent eligibility decision. The interactive experience exposes how changing a structured fact changes the proof and resulting explanation.
 
