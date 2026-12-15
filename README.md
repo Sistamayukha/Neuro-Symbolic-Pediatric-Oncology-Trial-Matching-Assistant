@@ -255,15 +255,55 @@ These files are loaded at startup. The other CSVs support evaluation and reprodu
 - AutoTrial studies language generation for designing eligibility criteria. Here, the language model verbalizes an existing assessment and its supplied evidence. [Wang et al.](https://arxiv.org/abs/2305.11366)
 - NLI4PR motivates reasoning over patient information and trial criteria. The proof table and what-if editor expose the effect of individual structured facts. [Aguiar et al.](https://aclanthology.org/2025.cl4health-1.21/)
 
-## Project status, contributions, and limitations
+## Final Project Status
 
-The project includes the trial corpus, synthetic case set, retrieval benchmarks, integrated rankings, symbolic assessments, proof-guided explanation planning, saved verifier-checked text, deterministic fallback, and the interactive Streamlit demonstration.
+The project successfully implements an interactive neuro-symbolic
+clinical-trial screening prototype that integrates clinical-trial
+retrieval, structured synthetic patient profiles, symbolic eligibility
+reasoning, criterion-level proof traces, missing-information questions,
+LLM-based explanation generation, heuristic verification, and
+deterministic fallback.
 
-- **Mayukha Sista** prepared the trial and synthetic case data, evaluated retrieval methods, and supported integration and local UI testing. Next work includes clean-environment reproducibility and expanding retrieval evaluation.
-- **Prashanth Reddy Pavudala** developed the symbolic rule representation and three-valued evaluation and produced criterion-level proof records. Next work includes checking encoded criteria against source text and expanding edge-case coverage.
-- **Sai Satwika Reddy K** developed the initial explanation planner, grouped evidence by status, and added missing-information questions. Her Milestone 3 responsibility covers explanation generation, verification, and interface integration. Next work includes stronger evidence checks and additional fallback tests.
+The Streamlit application supports interactive patient fact modification
+and symbolic reevaluation, allowing users to inspect how changes in
+patient information affect screening outcomes and explanations.
 
-The app consumes structured synthetic facts. Free-text patient fact extraction, strict recruitment/age/disease prefilters, and claim-by-claim verification are outside the implemented demo. Five trials have rule coverage, and even those rule sets cover selected criteria. The five-case retrieval benchmark and rule-derived reference statuses are development checks. Broader evaluation, clinician review, and a controlled comparison with a retrieval-plus-LLM baseline remain future work.
+## Team Contributions
+
+- **Mayukha Sista:** Contributed to clinical-trial data preparation,
+  synthetic patient profile development, retrieval implementation,
+  comparative retrieval evaluation, system integration, Streamlit
+  interface development, and application testing.
+
+- **Prashanth Reddy Pavudala:** Contributed to symbolic rule representation,
+  eligibility criteria encoding, three-valued logical evaluation,
+  and criterion-level proof trace generation.
+
+- **Sai Satwika Reddy K:** Contributed to structured explanation planning,
+  evidence organization, missing-information question generation,
+  and the explanation generation and verification components.
+
+## Limitations
+
+- The system uses structured synthetic patient profiles rather than
+  real clinical records.
+- Symbolic reasoning covers selected eligibility criteria from five
+  clinical trials.
+- Retrieval performance was evaluated using a small five-pair
+  development benchmark.
+- LLM-generated explanations undergo heuristic rather than
+  comprehensive claim-level verification.
+- The system has not undergone independent clinical validation.
+
+## Future Work
+
+- Expand the clinical-trial corpus and symbolic rule coverage.
+- Implement automated patient fact extraction from clinical narratives.
+- Introduce recruitment status, age, and disease-based retrieval filters.
+- Improve explanation verification and evidence-grounding mechanisms.
+- Conduct larger-scale retrieval evaluation and clinical expert review.
+- Compare the neuro-symbolic system against a RAG + LLM baseline.
+
 
 ## Responsible use and submission
 
