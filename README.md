@@ -304,7 +304,18 @@ patient information affect screening outcomes and explanations.
 - Conduct larger-scale retrieval evaluation and clinical expert review.
 - Compare the neuro-symbolic system against a RAG + LLM baseline.
 
-
 ## Responsible use and submission
 
 This is an educational research prototype, not a validated clinical decision-support tool. Only synthetic patient profiles and public registry data are used. Retrieval scores represent document similarity, not clinical eligibility probabilities. The separate course LLM-use supplement documents development and README assistance; the application’s use of an LLM is described above.
+
+## Project Documentation
+
+The following documents describe the development of ProofPath TrialMatch
+throughout the semester, from the initial proposal to the integrated
+neuro-symbolic system and interactive demonstration.
+
+| Milestone | Document | Description |
+|---|---|---|
+| Milestone 1 | [Project Proposal](docs/team9-proposal.pdf) | Project motivation, objectives, proposed methodology, initial system architecture, and implementation plan. |
+| Milestone 2 | [Progress Report](docs/group9-milestone2.pdf) | Data preparation, synthetic patient profiles, symbolic rule encoding, retrieval experiments, preliminary evaluation, and backend architecture. |
+| Milestone 3 | [System Demonstration Supplement](docs/group9-supplement%20%281%29.pdf) | Detailed system architecture, integrated neuro-symbolic pipeline, LLM explanation generation, verification, interactive interface, and project progress. |
